@@ -1,0 +1,47 @@
+{
+  "now": "riemann",
+  "since": "Dec 2026",
+  "holes": [
+    {
+      "id": "riemann",
+      "name": "Riemann hypothesis",
+      "status": "in progress"
+    },
+    {
+      "id": "poincare",
+      "name": "Poincaré conjecture",
+      "status": "solved",
+      "note": "Perelman, 2003"
+    },
+    {
+      "id": "pnp",
+      "name": "P versus NP",
+      "status": "open"
+    },
+    {
+      "id": "hodge",
+      "name": "Hodge conjecture",
+      "status": "open"
+    },
+    {
+      "id": "yangmills",
+      "name": "Yang-Mills mass gap",
+      "status": "open"
+    },
+    {
+      "id": "navier",
+      "name": "Navier-Stokes smoothness",
+      "status": "open"
+    },
+    {
+      "id": "bsd",
+      "name": "Birch and Swinnerton-Dyer",
+      "status": "open"
+    }
+  ],
+  "side": [
+    "maths",
+    "signal processing",
+    "predictive CV"
+  ]
+}
