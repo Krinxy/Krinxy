@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-label="878 commits on 53 days in the last year, colored by language, with a 24 hour commit wheel">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-label="249 commits on 23 days in the last year, colored by language, with a 24 hour commit wheel">
 <rect x="0.5" y="0.5" width="899" height="311" rx="8" fill="#2B2A28" stroke="#3F3D3A"/>
-<text x="30" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAF9F5">878</text>
-<text x="119" y="58" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#B0AEA5">commits on 53 days in the last year</text>
+<text x="30" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAF9F5">249</text>
+<text x="119" y="58" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#B0AEA5">commits on 23 days in the last year</text>
 <text x="30" y="84" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">One square per day, colored by the language of the repository I committed to most.</text>
-<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">8</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
-<text x="690" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">8</text><text x="690" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">longest streak</text>
+<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">9</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
+<text x="690" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">9</text><text x="690" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">longest streak</text>
 <rect x="30.0" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="30.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="30.0" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -106,7 +106,7 @@
 <rect x="210.6" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="210.6" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="210.6" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="210.6" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-03-18: 2 commits, mostly TypeScript</title></rect>
+<rect x="210.6" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="210.6" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="210.6" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="210.6" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -116,10 +116,10 @@
 <rect x="223.5" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="223.5" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="223.5" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="223.5" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-03-28: 21 commits, mostly TypeScript</title></rect>
-<rect x="236.4" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-03-29: 7 commits, mostly TypeScript</title></rect>
-<rect x="236.4" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-03-30: 19 commits, mostly TypeScript</title></rect>
-<rect x="236.4" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-03-31: 2 commits, mostly TypeScript</title></rect>
+<rect x="223.5" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="236.4" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="236.4" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="236.4" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="236.4" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="236.4" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="236.4" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -129,7 +129,7 @@
 <rect x="249.3" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="249.3" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="249.3" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="249.3" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-04-10: 11 commits, mostly TypeScript</title></rect>
+<rect x="249.3" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="249.3" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="262.2" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="262.2" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -137,23 +137,23 @@
 <rect x="262.2" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="262.2" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="262.2" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="262.2" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.45"><title>2026-04-18: 1 commits, mostly TypeScript</title></rect>
-<rect x="275.1" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-04-19: 12 commits, mostly TypeScript</title></rect>
+<rect x="262.2" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="275.1" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="275.1" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="275.1" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.85"><title>2026-04-21: 6 commits, mostly TypeScript</title></rect>
+<rect x="275.1" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="275.1" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="275.1" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.85"><title>2026-04-23: 6 commits, mostly TypeScript</title></rect>
-<rect x="275.1" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-04-24: 13 commits, mostly TypeScript</title></rect>
-<rect x="275.1" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.85"><title>2026-04-25: 5 commits, mostly TypeScript</title></rect>
+<rect x="275.1" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="275.1" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="0.65"><title>2026-04-24: 2 commits, mostly Python</title></rect>
+<rect x="275.1" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="288.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.45"><title>2026-04-27: 1 commits, mostly TypeScript</title></rect>
+<rect x="288.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="288.0" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="300.9" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-05-03: 8 commits, mostly TypeScript</title></rect>
-<rect x="300.9" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-05-04: 16 commits, mostly TypeScript</title></rect>
+<rect x="300.9" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="300.9" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="300.9" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="300.9" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="300.9" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -187,41 +187,41 @@
 <rect x="352.5" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="352.5" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="352.5" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="365.4" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.45"><title>2026-06-07: 1 commits, mostly TypeScript</title></rect>
+<rect x="365.4" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="365.4" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="378.3" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-06-14: 2 commits, mostly TypeScript</title></rect>
-<rect x="378.3" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-06-15: 23 commits, mostly TypeScript</title></rect>
-<rect x="378.3" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-06-16: 14 commits, mostly TypeScript</title></rect>
+<rect x="378.3" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="378.3" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="378.3" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="378.3" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="378.3" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="378.3" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="378.3" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-06-20: 3 commits, mostly TypeScript</title></rect>
+<rect x="378.3" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="391.2" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="391.2" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-06-27: 8 commits, mostly TypeScript</title></rect>
-<rect x="404.1" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-06-28: 12 commits, mostly TypeScript</title></rect>
+<rect x="391.2" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="404.1" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="404.1" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="404.1" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="404.1" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.85"><title>2026-07-01: 6 commits, mostly TypeScript</title></rect>
-<rect x="404.1" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-07-02: 12 commits, mostly TypeScript</title></rect>
+<rect x="404.1" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="404.1" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="404.1" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="404.1" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.45"><title>2026-07-04: 1 commits, mostly TypeScript</title></rect>
+<rect x="404.1" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="417.0" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="417.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-07-06: 2 commits, mostly TypeScript</title></rect>
+<rect x="417.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="417.0" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="417.0" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="417.0" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="417.0" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="417.0" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-07-11: 2 commits, mostly TypeScript</title></rect>
+<rect x="417.0" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="429.9" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="429.9" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="429.9" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -343,7 +343,7 @@
 <rect x="636.3" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="649.2" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="649.2" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="649.2" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#DEA584" fill-opacity="0.45"><title>2026-11-10: 1 commits, mostly Rust</title></rect>
+<rect x="649.2" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="649.2" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="0.85"><title>2026-11-11: 5 commits, mostly Python</title></rect>
 <rect x="649.2" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="649.2" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -364,14 +364,14 @@
 <rect x="675.0" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="687.9" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="687.9" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="687.9" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-12-01: 3 commits, mostly TypeScript</title></rect>
-<rect x="687.9" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-02: 161 commits, mostly Python</title></rect>
-<rect x="687.9" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-03: 42 commits, mostly Python</title></rect>
-<rect x="687.9" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-04: 101 commits, mostly Python</title></rect>
-<rect x="687.9" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-05: 171 commits, mostly Python</title></rect>
-<rect x="700.8" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="0.65"><title>2026-12-06: 2 commits, mostly Python</title></rect>
-<rect x="700.8" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-07: 19 commits, mostly Python</title></rect>
-<rect x="700.8" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="687.9" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-12-01: 2 commits, mostly TypeScript</title></rect>
+<rect x="687.9" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="1.0"><title>2026-12-02: 80 commits, mostly TypeScript</title></rect>
+<rect x="687.9" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="687.9" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.45"><title>2026-12-04: 1 commits, mostly TypeScript</title></rect>
+<rect x="687.9" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="700.8" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="700.8" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="700.8" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="0.65"><title>2026-12-08: 2 commits, mostly Python</title></rect>
 <text x="30.0" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Dec</text>
 <text x="81.6" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Jan</text>
 <text x="133.2" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Feb</text>
@@ -385,35 +385,32 @@
 <text x="584.7" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Oct</text>
 <text x="636.3" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Nov</text>
 <text x="700.8" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Dec</text>
-<circle cx="35" cy="246" r="4.5" fill="#4B8BBE"/><text x="45" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Python <tspan fill="#B0AEA5">523</tspan></text>
-<circle cx="134" cy="246" r="4.5" fill="#3178C6"/><text x="144" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">TypeScript <tspan fill="#B0AEA5">297</tspan></text>
-<circle cx="261" cy="246" r="4.5" fill="#DEA584"/><text x="271" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Rust <tspan fill="#B0AEA5">54</tspan></text>
-<circle cx="339" cy="246" r="4.5" fill="#8A6BC0"/><text x="349" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">CSS <tspan fill="#B0AEA5">4</tspan></text>
-<text x="30" y="282" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">Busiest day: 2026-12-05, 171 commits, mostly Python.</text>
+<circle cx="35" cy="246" r="4.5" fill="#4B8BBE"/><text x="45" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Python <tspan fill="#B0AEA5">109</tspan></text>
+<circle cx="134" cy="246" r="4.5" fill="#3178C6"/><text x="144" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">TypeScript <tspan fill="#B0AEA5">83</tspan></text>
+<circle cx="254" cy="246" r="4.5" fill="#DEA584"/><text x="264" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Rust <tspan fill="#B0AEA5">53</tspan></text>
+<circle cx="332" cy="246" r="4.5" fill="#8A6BC0"/><text x="342" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">CSS <tspan fill="#B0AEA5">4</tspan></text>
+<text x="30" y="282" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">Busiest day: 2026-12-02, 80 commits, mostly TypeScript.</text>
 <circle cx="808" cy="169.15" r="28" fill="none" stroke="#3F3D3A"/><circle cx="808" cy="169.15" r="47" fill="none" stroke="#3F3D3A" stroke-dasharray="2 4"/><circle cx="808" cy="169.15" r="66" fill="none" stroke="#3F3D3A"/>
-<path d="M808.5 141.2 L808.7 128.6 A40.6 40.6 0 0 1 817.8 129.8 L814.8 142.0 A28 28 0 0 0 808.5 141.2 Z" fill="#D97757" fill-opacity="0.57"><title>00:00, 45 commits</title></path>
-<path d="M815.7 142.2 L817.3 136.6 A33.9 33.9 0 0 1 824.4 139.5 L821.6 144.7 A28 28 0 0 0 815.7 142.2 Z" fill="#D97757" fill-opacity="0.45"><title>01:00, 21 commits</title></path>
-<path d="M822.4 145.1 L826.6 138.2 A36.1 36.1 0 0 1 833.1 143.2 L827.5 149.0 A28 28 0 0 0 822.4 145.1 Z" fill="#D97757" fill-opacity="0.49"><title>02:00, 29 commits</title></path>
-<path d="M828.1 149.7 L855.5 123.3 A66.0 66.0 0 0 1 864.6 135.2 L832.0 154.7 A28 28 0 0 0 828.1 149.7 Z" fill="#D97757" fill-opacity="1.00"><title>03:00, 136 commits</title></path>
-<path d="M832.5 155.6 L839.3 151.8 A35.8 35.8 0 0 1 842.4 159.3 L834.9 161.4 A28 28 0 0 0 832.5 155.6 Z" fill="#D97757" fill-opacity="0.48"><title>04:00, 28 commits</title></path>
-<path d="M835.2 162.4 L836.5 162.0 A29.4 29.4 0 0 1 837.4 168.6 L836.0 168.7 A28 28 0 0 0 835.2 162.4 Z" fill="#D97757" fill-opacity="0.37"><title>05:00, 5 commits</title></path>
-<path d="M836.0 169.6 L837.4 169.7 A29.4 29.4 0 0 1 836.5 176.3 L835.2 175.9 A28 28 0 0 0 836.0 169.6 Z" fill="#D97757" fill-opacity="0.37"><title>06:00, 5 commits</title></path>
-<path d="M834.9 176.9 L836.3 177.3 A29.4 29.4 0 0 1 833.7 183.4 L832.5 182.7 A28 28 0 0 0 834.9 176.9 Z" fill="#D97757" fill-opacity="0.37"><title>07:00, 5 commits</title></path>
-<path d="M827.5 189.3 L834.2 196.3 A37.8 37.8 0 0 1 827.5 201.5 L822.4 193.2 A28 28 0 0 0 827.5 189.3 Z" fill="#D97757" fill-opacity="0.52"><title>09:00, 35 commits</title></path>
-<path d="M821.6 193.6 L823.5 197.1 A31.9 31.9 0 0 1 816.8 199.8 L815.7 196.1 A28 28 0 0 0 821.6 193.6 Z" fill="#D97757" fill-opacity="0.42"><title>10:00, 14 commits</title></path>
-<path d="M814.8 196.3 L815.7 200.1 A31.9 31.9 0 0 1 808.6 201.1 L808.5 197.1 A28 28 0 0 0 814.8 196.3 Z" fill="#D97757" fill-opacity="0.42"><title>11:00, 14 commits</title></path>
-<path d="M807.5 197.1 L807.2 214.5 A45.3 45.3 0 0 1 797.0 213.1 L801.2 196.3 A28 28 0 0 0 807.5 197.1 Z" fill="#D97757" fill-opacity="0.65"><title>12:00, 62 commits</title></path>
-<path d="M800.3 196.1 L797.0 207.3 A39.7 39.7 0 0 1 788.7 203.9 L794.4 193.6 A28 28 0 0 0 800.3 196.1 Z" fill="#D97757" fill-opacity="0.55"><title>13:00, 42 commits</title></path>
-<path d="M793.6 193.2 L791.0 197.5 A33.0 33.0 0 0 1 785.1 192.9 L788.5 189.3 A28 28 0 0 0 793.6 193.2 Z" fill="#D97757" fill-opacity="0.44"><title>14:00, 18 commits</title></path>
-<path d="M787.9 188.6 L775.4 200.6 A45.3 45.3 0 0 1 769.2 192.5 L784.0 183.6 A28 28 0 0 0 787.9 188.6 Z" fill="#D97757" fill-opacity="0.65"><title>15:00, 62 commits</title></path>
-<path d="M783.5 182.7 L759.1 196.3 A55.9 55.9 0 0 1 754.2 184.6 L781.1 176.9 A28 28 0 0 0 783.5 182.7 Z" fill="#D97757" fill-opacity="0.83"><title>16:00, 100 commits</title></path>
-<path d="M780.8 175.9 L755.6 182.2 A54.0 54.0 0 0 1 754.0 170.1 L780.0 169.6 A28 28 0 0 0 780.8 175.9 Z" fill="#D97757" fill-opacity="0.79"><title>17:00, 93 commits</title></path>
-<path d="M780.0 168.7 L771.1 168.5 A36.9 36.9 0 0 1 772.2 160.2 L780.8 162.4 A28 28 0 0 0 780.0 168.7 Z" fill="#D97757" fill-opacity="0.50"><title>18:00, 32 commits</title></path>
-<path d="M781.1 161.4 L778.4 160.7 A30.8 30.8 0 0 1 781.1 154.2 L783.5 155.6 A28 28 0 0 0 781.1 161.4 Z" fill="#D97757" fill-opacity="0.40"><title>19:00, 10 commits</title></path>
-<path d="M784.0 154.7 L779.0 151.7 A33.9 33.9 0 0 1 783.6 145.6 L787.9 149.7 A28 28 0 0 0 784.0 154.7 Z" fill="#D97757" fill-opacity="0.45"><title>20:00, 21 commits</title></path>
-<path d="M788.5 149.0 L783.9 144.2 A34.7 34.7 0 0 1 790.1 139.4 L793.6 145.1 A28 28 0 0 0 788.5 149.0 Z" fill="#D97757" fill-opacity="0.46"><title>21:00, 24 commits</title></path>
-<path d="M794.4 144.7 L790.1 136.8 A36.9 36.9 0 0 1 797.8 133.6 L800.3 142.2 A28 28 0 0 0 794.4 144.7 Z" fill="#D97757" fill-opacity="0.50"><title>22:00, 32 commits</title></path>
-<path d="M801.2 142.0 L798.2 129.8 A40.6 40.6 0 0 1 807.3 128.6 L807.5 141.2 A28 28 0 0 0 801.2 142.0 Z" fill="#D97757" fill-opacity="0.57"><title>23:00, 45 commits</title></path>
+<path d="M808.5 141.2 L808.7 130.5 A38.6 38.6 0 0 1 817.3 131.7 L814.8 142.0 A28 28 0 0 0 808.5 141.2 Z" fill="#D97757" fill-opacity="0.53"><title>00:00, 14 commits</title></path>
+<path d="M815.7 142.2 L817.2 137.1 A33.3 33.3 0 0 1 824.2 140.0 L821.6 144.7 A28 28 0 0 0 815.7 142.2 Z" fill="#D97757" fill-opacity="0.44"><title>01:00, 7 commits</title></path>
+<path d="M822.4 145.1 L825.9 139.3 A34.8 34.8 0 0 1 832.2 144.1 L827.5 149.0 A28 28 0 0 0 822.4 145.1 Z" fill="#D97757" fill-opacity="0.47"><title>02:00, 9 commits</title></path>
+<path d="M828.1 149.7 L855.5 123.3 A66.0 66.0 0 0 1 864.6 135.2 L832.0 154.7 A28 28 0 0 0 828.1 149.7 Z" fill="#D97757" fill-opacity="1.00"><title>03:00, 50 commits</title></path>
+<path d="M832.5 155.6 L833.8 154.8 A29.5 29.5 0 0 1 836.4 161.0 L834.9 161.4 A28 28 0 0 0 832.5 155.6 Z" fill="#D97757" fill-opacity="0.38"><title>04:00, 2 commits</title></path>
+<path d="M834.9 176.9 L838.6 177.9 A31.8 31.8 0 0 1 835.8 184.6 L832.5 182.7 A28 28 0 0 0 834.9 176.9 Z" fill="#D97757" fill-opacity="0.41"><title>07:00, 5 commits</title></path>
+<path d="M827.5 189.3 L829.6 191.5 A31.0 31.0 0 0 1 824.0 195.8 L822.4 193.2 A28 28 0 0 0 827.5 189.3 Z" fill="#D97757" fill-opacity="0.40"><title>09:00, 4 commits</title></path>
+<path d="M821.6 193.6 L825.6 201.0 A36.4 36.4 0 0 1 818.0 204.1 L815.7 196.1 A28 28 0 0 0 821.6 193.6 Z" fill="#D97757" fill-opacity="0.49"><title>10:00, 11 commits</title></path>
+<path d="M814.8 196.3 L816.2 202.2 A34.1 34.1 0 0 1 808.6 203.2 L808.5 197.1 A28 28 0 0 0 814.8 196.3 Z" fill="#D97757" fill-opacity="0.45"><title>11:00, 8 commits</title></path>
+<path d="M807.5 197.1 L807.2 216.9 A47.8 47.8 0 0 1 796.4 215.5 L801.2 196.3 A28 28 0 0 0 807.5 197.1 Z" fill="#D97757" fill-opacity="0.69"><title>12:00, 26 commits</title></path>
+<path d="M800.3 196.1 L798.8 201.2 A33.3 33.3 0 0 1 791.8 198.3 L794.4 193.6 A28 28 0 0 0 800.3 196.1 Z" fill="#D97757" fill-opacity="0.44"><title>13:00, 7 commits</title></path>
+<path d="M793.6 193.2 L791.6 196.4 A31.8 31.8 0 0 1 785.9 192.0 L788.5 189.3 A28 28 0 0 0 793.6 193.2 Z" fill="#D97757" fill-opacity="0.41"><title>14:00, 5 commits</title></path>
+<path d="M787.9 188.6 L779.1 197.0 A40.2 40.2 0 0 1 773.6 189.8 L784.0 183.6 A28 28 0 0 0 787.9 188.6 Z" fill="#D97757" fill-opacity="0.56"><title>15:00, 16 commits</title></path>
+<path d="M783.5 182.7 L778.9 185.3 A33.3 33.3 0 0 1 776.0 178.3 L781.1 176.9 A28 28 0 0 0 783.5 182.7 Z" fill="#D97757" fill-opacity="0.44"><title>16:00, 7 commits</title></path>
+<path d="M780.8 175.9 L755.0 182.4 A54.6 54.6 0 0 1 753.4 170.1 L780.0 169.6 A28 28 0 0 0 780.8 175.9 Z" fill="#D97757" fill-opacity="0.80"><title>17:00, 35 commits</title></path>
+<path d="M780.0 168.7 L772.4 168.5 A35.6 35.6 0 0 1 773.5 160.5 L780.8 162.4 A28 28 0 0 0 780.0 168.7 Z" fill="#D97757" fill-opacity="0.48"><title>18:00, 10 commits</title></path>
+<path d="M781.1 161.4 L777.4 160.4 A31.8 31.8 0 0 1 780.2 153.7 L783.5 155.6 A28 28 0 0 0 781.1 161.4 Z" fill="#D97757" fill-opacity="0.41"><title>19:00, 5 commits</title></path>
+<path d="M784.0 154.7 L779.4 152.0 A33.3 33.3 0 0 1 784.0 146.0 L787.9 149.7 A28 28 0 0 0 784.0 154.7 Z" fill="#D97757" fill-opacity="0.44"><title>20:00, 7 commits</title></path>
+<path d="M794.4 144.7 L791.1 138.7 A34.8 34.8 0 0 1 798.4 135.7 L800.3 142.2 A28 28 0 0 0 794.4 144.7 Z" fill="#D97757" fill-opacity="0.47"><title>22:00, 9 commits</title></path>
+<path d="M801.2 142.0 L799.0 133.1 A37.1 37.1 0 0 1 807.4 132.0 L807.5 141.2 A28 28 0 0 0 801.2 142.0 Z" fill="#D97757" fill-opacity="0.51"><title>23:00, 12 commits</title></path>
 <text x="808.0" y="93.7" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">00</text>
 <text x="887.0" y="172.7" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">06</text>
 <text x="808.0" y="251.7" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">12</text>
