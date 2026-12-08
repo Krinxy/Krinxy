@@ -28,7 +28,7 @@ ROWS = [  # label, then tools (name, logo, favorite); "@name" is a Simple Icons 
     ("Languages", [("Rust", "rust", True), ("C#", "csharp.png", True), ("Python", "@python", True)]),
     ("Vision and ML", [("OpenCV", "@opencv", False), ("PyTorch", "@pytorch", False), ("NumPy", "@numpy", False)]),
     ("Agentic", [("Claude Code", "claude-code", False), ("MCP", "@modelcontextprotocol", False), ("Hugging Face", "@huggingface", False)]),
-    ("Where it runs", [("IoT", "@mqtt", False), ("Docker", "docker", False), ("AWS", "aws", False)]),
+    ("Where it runs", [("IoT", "@iot", False), ("Docker", "docker", False), ("AWS", "aws", False)]),
 ]
 
 
