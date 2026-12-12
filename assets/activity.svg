@@ -3,7 +3,7 @@
 <text x="30" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAF9F5">893</text>
 <text x="119" y="58" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#B0AEA5">commits on 56 days in the last year</text>
 <text x="30" y="84" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">One square per day, colored by the language of the repository I committed to most.</text>
-<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">11</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
+<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">0</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
 <text x="690" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">11</text><text x="690" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">longest streak</text>
 <rect x="30.0" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="30.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -375,6 +375,7 @@
 <rect x="700.8" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-09: 7 commits, mostly Python</title></rect>
 <rect x="700.8" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#3178C6" fill-opacity="0.65"><title>2026-12-10: 3 commits, mostly TypeScript</title></rect>
 <rect x="700.8" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="700.8" y="199.4" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <text x="30.0" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Dec</text>
 <text x="81.6" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Jan</text>
 <text x="133.2" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Feb</text>
@@ -423,5 +424,5 @@
 <text x="729.0" y="172.7" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">18</text>
 <text x="808" y="166.15" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="9" fill="#B0AEA5">peak</text><text x="808" y="182.15" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#FAF9F5">03:00</text>
 <text x="808" y="269.15" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11" fill="#B0AEA5">commits by hour (Europe/Berlin)</text>
-<text x="870" y="300" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">updated 2026-12-11</text>
+<text x="870" y="300" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">updated 2026-12-12</text>
 </svg>
