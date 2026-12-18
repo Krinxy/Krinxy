@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-label="893 commits on 56 days in the last year, colored by language, with a 24 hour commit wheel">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-label="914 commits on 57 days in the last year, colored by language, with a 24 hour commit wheel">
 <rect x="0.5" y="0.5" width="899" height="311" rx="8" fill="#2B2A28" stroke="#3F3D3A"/>
-<text x="30" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAF9F5">893</text>
-<text x="119" y="58" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#B0AEA5">commits on 56 days in the last year</text>
+<text x="30" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAF9F5">914</text>
+<text x="119" y="58" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#B0AEA5">commits on 57 days in the last year</text>
 <text x="30" y="84" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">One square per day, colored by the language of the repository I committed to most.</text>
-<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">0</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
+<text x="590" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">1</text><text x="590" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">day streak</text>
 <text x="690" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#D97757">11</text><text x="690" y="76" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#B0AEA5">longest streak</text>
 <rect x="30.0" y="122.0" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="30.0" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
@@ -373,7 +373,8 @@
 <rect x="700.8" y="134.9" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="700.8" y="147.8" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <rect x="700.8" y="160.7" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
-<rect x="700.8" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
+<rect x="700.8" y="173.6" width="10.5" height="10.5" rx="2.2" fill="#4B8BBE" fill-opacity="1.0"><title>2026-12-17: 21 commits, mostly Python</title></rect>
+<rect x="700.8" y="186.5" width="10.5" height="10.5" rx="2.2" fill="#34322f"/>
 <text x="30.0" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Dec</text>
 <text x="68.7" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Jan</text>
 <text x="120.3" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Feb</text>
@@ -387,7 +388,7 @@
 <text x="571.8" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Oct</text>
 <text x="623.4" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Nov</text>
 <text x="687.9" y="114" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">Dec</text>
-<circle cx="35" cy="246" r="4.5" fill="#4B8BBE"/><text x="45" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Python <tspan fill="#B0AEA5">535</tspan></text>
+<circle cx="35" cy="246" r="4.5" fill="#4B8BBE"/><text x="45" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Python <tspan fill="#B0AEA5">556</tspan></text>
 <circle cx="134" cy="246" r="4.5" fill="#3178C6"/><text x="144" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">TypeScript <tspan fill="#B0AEA5">300</tspan></text>
 <circle cx="261" cy="246" r="4.5" fill="#DEA584"/><text x="271" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">Rust <tspan fill="#B0AEA5">54</tspan></text>
 <circle cx="339" cy="246" r="4.5" fill="#8A6BC0"/><text x="349" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#FAF9F5">CSS <tspan fill="#B0AEA5">4</tspan></text>
@@ -403,9 +404,9 @@
 <path d="M834.9 176.9 L836.3 177.3 A29.4 29.4 0 0 1 833.7 183.4 L832.5 182.7 A28 28 0 0 0 834.9 176.9 Z" fill="#D97757" fill-opacity="0.37"><title>07:00, 5 commits</title></path>
 <path d="M827.5 189.3 L834.2 196.3 A37.8 37.8 0 0 1 827.5 201.5 L822.4 193.2 A28 28 0 0 0 827.5 189.3 Z" fill="#D97757" fill-opacity="0.52"><title>09:00, 35 commits</title></path>
 <path d="M821.6 193.6 L823.5 197.1 A31.9 31.9 0 0 1 816.8 199.8 L815.7 196.1 A28 28 0 0 0 821.6 193.6 Z" fill="#D97757" fill-opacity="0.42"><title>10:00, 14 commits</title></path>
-<path d="M814.8 196.3 L815.7 200.1 A31.9 31.9 0 0 1 808.6 201.1 L808.5 197.1 A28 28 0 0 0 814.8 196.3 Z" fill="#D97757" fill-opacity="0.42"><title>11:00, 14 commits</title></path>
-<path d="M807.5 197.1 L807.2 214.5 A45.3 45.3 0 0 1 797.0 213.1 L801.2 196.3 A28 28 0 0 0 807.5 197.1 Z" fill="#D97757" fill-opacity="0.65"><title>12:00, 62 commits</title></path>
-<path d="M800.3 196.1 L797.0 207.3 A39.7 39.7 0 0 1 788.7 203.9 L794.4 193.6 A28 28 0 0 0 800.3 196.1 Z" fill="#D97757" fill-opacity="0.55"><title>13:00, 42 commits</title></path>
+<path d="M814.8 196.3 L816.5 203.1 A35.0 35.0 0 0 1 808.6 204.1 L808.5 197.1 A28 28 0 0 0 814.8 196.3 Z" fill="#D97757" fill-opacity="0.47"><title>11:00, 25 commits</title></path>
+<path d="M807.5 197.1 L807.2 215.0 A45.9 45.9 0 0 1 796.9 213.7 L801.2 196.3 A28 28 0 0 0 807.5 197.1 Z" fill="#D97757" fill-opacity="0.66"><title>12:00, 64 commits</title></path>
+<path d="M800.3 196.1 L796.4 209.5 A42.0 42.0 0 0 1 787.7 205.9 L794.4 193.6 A28 28 0 0 0 800.3 196.1 Z" fill="#D97757" fill-opacity="0.59"><title>13:00, 50 commits</title></path>
 <path d="M793.6 193.2 L791.0 197.5 A33.0 33.0 0 0 1 785.1 192.9 L788.5 189.3 A28 28 0 0 0 793.6 193.2 Z" fill="#D97757" fill-opacity="0.44"><title>14:00, 18 commits</title></path>
 <path d="M787.9 188.6 L775.2 200.8 A45.6 45.6 0 0 1 768.9 192.6 L784.0 183.6 A28 28 0 0 0 787.9 188.6 Z" fill="#D97757" fill-opacity="0.65"><title>15:00, 63 commits</title></path>
 <path d="M783.5 182.7 L758.8 196.4 A56.2 56.2 0 0 1 754.0 184.6 L781.1 176.9 A28 28 0 0 0 783.5 182.7 Z" fill="#D97757" fill-opacity="0.83"><title>16:00, 101 commits</title></path>
@@ -422,5 +423,5 @@
 <text x="729.0" y="172.7" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">18</text>
 <text x="808" y="166.15" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="9" fill="#B0AEA5">peak</text><text x="808" y="182.15" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#FAF9F5">03:00</text>
 <text x="808" y="269.15" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11" fill="#B0AEA5">commits by hour (Europe/Berlin)</text>
-<text x="870" y="300" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">updated 2026-12-17</text>
+<text x="870" y="300" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="10" fill="#B0AEA5">updated 2026-12-18</text>
 </svg>
